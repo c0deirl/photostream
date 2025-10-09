@@ -6,6 +6,7 @@ This application allows the parents to post pictures and videos (without reduced
 
 ## Features
 
+- Customizable Logo and Application Title
 - Photo stream display with grid layout
 - View photos/videos in full-screen modal
 - Download photos and videos
