@@ -1,6 +1,8 @@
 # Photo Stream App
 
-A full-stack photo and video stream application built with modern web technologies. I needed a program to be able to share photos and videos of my kids soccer team, but without posting them on facebook or other social media. I wanted privacy, and to know where my data and pictures of my kids are. This application allows the parents to post pictures and videos (without reduced quality) and maintain some peace of mind on where the pictures are. 
+A full-stack photo and video stream application built with modern web technologies.  
+I needed a program to be able to share photos and videos of my kids soccer team, but without posting them on facebook or other social media. I wanted privacy, and to know where my data and pictures of my kids are.  
+This application allows the parents to post pictures and videos (without reduced quality) and maintain some peace of mind on where the pictures are. 
 
 ## Features
 
