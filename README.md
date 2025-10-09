@@ -32,7 +32,8 @@ Visit http://localhost/ to access the app after starting services. Upload media 
 
 ## Screenshots
 <img width="1352" height="728" alt="Screenshot 2025-10-09 072806" src="https://github.com/user-attachments/assets/936ac585-14d0-4853-9289-fbdc09109f8a" />
-
+<img width="1334" height="892" alt="Screenshot 2025-10-09 075342" src="https://github.com/user-attachments/assets/6433365e-35c6-4a8b-bc68-885669c3aeb7" />
+<img width="1319" height="878" alt="Screenshot 2025-10-09 075555" src="https://github.com/user-attachments/assets/863a6f25-05ac-451b-81ef-09c232241281" />
 
 ## Contributing
 PRs and issues are welcome! Follow these steps:
