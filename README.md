@@ -46,13 +46,11 @@ PRs and issues are welcome! Follow these steps:
 Distributed under the MIT License. See `LICENSE` for more details.
 
 ## Authors
-- Matt Sece for initial work and development
+- c0deirl for initial work and development
 
 ## Acknowledgements
 - [MUI](https://mui.com)
 - [Docker Documentation](https://docs.docker.com)
 - [MongoDB](https://www.mongodb.com/)
 
-> "A {{tag}}-{{year}} project by {{team}}".
-
-MIT License | 2021-2024 | Matt Sece
+MIT License | 2021-2025 | c0deirl
