@@ -1,0 +1,4 @@
+{
+  "mongoURI": "mongodb://localhost:27017/photostream",
+  "jwtSecret": "photo_stream_secret_token"
+}
